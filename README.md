@@ -1,3 +1,5 @@
+![ECHO: The Last Signal](poster.jpg)
+
 # ECHO: The Last Signal — Demo Feedback & Bug Reports
 
 Thank you for playing the demo of **ECHO: The Last Signal**!
